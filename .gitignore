@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# YOLOv8 auto-generated
+runs/
+*.cache
+outputs/
+
+# Large model/data files
+*.zip
+*.tar.gz
+pothole_raw/
+
+# Duplicate model weights (keep only root yolov8n.pt)
+models/
+scripts/*.pt
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.vscode/
+.idea/
